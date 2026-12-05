@@ -15,27 +15,20 @@
 
   <br>
 
-  <!-- Tech Stack & Platforms Badges (Clean Light Style) -->
+<!-- Tech Stack & Platforms (Light Theme - Single Clean Row) -->
   <p>
-    <img src="https://img.shields.io/badge/Linux-F8F9FA?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Windows-F8F9FA?style=flat-square&logo=windows&logoColor=0078D6" alt="Windows" />
-    <img src="https://img.shields.io/badge/JavaScript-F8F9FA?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/TypeScript-F8F9FA?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/Python-F8F9FA?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-    <img src="https://img.shields.io/badge/Rust-F8F9FA?style=flat-square&logo=rust&logoColor=black" alt="Rust" />
-    <img src="https://img.shields.io/badge/Shell-F8F9FA?style=flat-square&logo=gnu-bash&logoColor=4EAA25" alt="Shell" />
-    <img src="https://img.shields.io/badge/HTML5-F8F9FA?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-F8F9FA?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-    <img src="https://img.shields.io/badge/Next.js-F8F9FA?style=flat-square&logo=nextdotjs&logoColor=black" alt="Next.js" />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=linux,windows,js,ts,py,rust,bash,html,css,nextjs&theme=light" alt="Tech Stack" />
+    </a>
   </p>
 
   <br>
 
-  <!-- GitHub Stats (Light / White Theme) -->
+  <!-- GitHub Stats (Reliable Light Theme Cards) -->
   <p>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vojislav77&show_icons=true&theme=default&hide_border=false&border_color=E1E4E8&bg_color=FFFFFF&title_color=24292F&icon_color=0969DA&text_color=57606A" alt="Vojislav77's GitHub Stats" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vojislav77&theme=default" alt="GitHub Stats" />
     &nbsp;
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vojislav77&layout=compact&theme=default&hide_border=false&border_color=E1E4E8&bg_color=FFFFFF&title_color=24292F&text_color=57606A" alt="Top Languages" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vojislav77&theme=default" alt="Top Languages" />
   </p>
 </div>
 
