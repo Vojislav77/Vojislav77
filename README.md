@@ -129,22 +129,42 @@
 <div align="center">
   <h3>Digital Products & Free Releases</h3>
   <p>
-    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
+    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
     <br>
-    You can find the full collections on <a href="[https://www.etsy.com/shop/VKStudioCoSerbia](https://www.etsy.com/shop/VKStudioCoSerbia)" target="_blank" rel="noopener noreferrer"><strong>Etsy</strong></a>, <a href="[https://vkstudioco.gumroad.com/](https://vkstudioco.gumroad.com/)" target="_blank" rel="noopener noreferrer"><strong>Gumroad</strong></a>, and <a href="[https://payhip.com/vkstudioco](https://payhip.com/vkstudioco)" target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a>—and I regularly share free versions, samples, and starter assets right here on GitHub.
+    You can find the full collections on <a href="https://www.etsy.com/shop/VKStudioCoSerbia" target="_blank" rel="noopener noreferrer"><strong>Etsy</strong></a>, <a href="https://vkstudioco.gumroad.com/" target="_blank" rel="noopener noreferrer"><strong>Gumroad</strong></a>, and <a href="https://payhip.com/vkstudioco" target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a>—and I regularly share free versions, samples, and starter assets right here on GitHub.
   </p>
 
   <br>
 
-  <!-- Clean Static Flow Diagram (No Zoom/Pan UI Buttons) -->
+  <!-- Native Visual Storefront & Freebie Tree (Zero External Renderers, Zero UI Buttons) -->
   <p>
-    <img src="[https://mermaid.ink/svg/pako:eNp1kMFOwzAMhl_F8jkH2m1T1wE7IaEJiUs79ZDUoUnjJmsSpw5V1bsTVwy2m6Xf9vz_2X4z6FhaJ00y8l523h5k1e1hD779wS-vT-u1Q0r0gO6D7a8j6sV-3z1t1w4a1qV10iQj72Xn7UFW3R724Nsf_PL6tF47pEQP6D7Y_jqiXuz33dN27aBhXVonTTLynv8P_gE9X1-b](https://mermaid.ink/svg/pako:eNp1kMFOwzAMhl_F8jkH2m1T1wE7IaEJiUs79ZDUoUnjJmsSpw5V1bsTVwy2m6Xf9vz_2X4z6FhaJ00y8l523h5k1e1hD779wS-vT-u1Q0r0gO6D7a8j6sV-3z1t1w4a1qV10iQj72Xn7UFW3R724Nsf_PL6tF47pEQP6D7Y_jqiXuz33dN27aBhXVonTTLynv8P_gE9X1-b)" alt="VK Studio Co. Ecosystem" />
+    <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/VK_Studio_Co.-Digital_Templates_%26_Planners-24292F?style=for-the-badge" alt="VK Studio Co." />
+    </a>
+    <br>
+    &#8595;
+    <br>
+    <a href="https://github.com/Vojislav77?tab=repositories">
+      <img src="https://img.shields.io/badge/GitHub-Free_Samples_%26_Starter_Assets-F8F9FA?style=flat-square&logo=github&logoColor=24292F" alt="GitHub Free Releases" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://www.etsy.com/shop/VKStudioCoSerbia" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Etsy-Full_Collections-F8F9FA?style=flat-square&logo=etsy&logoColor=F1641E" alt="Etsy Shop" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://vkstudioco.gumroad.com/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Gumroad-Full_Collections-F8F9FA?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Shop" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://payhip.com/vkstudioco" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Payhip-Full_Collections-F8F9FA?style=flat-square" alt="Payhip Shop" />
+    </a>
   </p>
 
   <br>
 
   <p>
-    <em>Thanks for visiting my profile! Feel free to connect on <a href="[https://www.linkedin.com/in/vojislavkorac/](https://www.linkedin.com/in/vojislavkorac/)">LinkedIn</a> or explore more of my work at <a href="[https://vojislavkorac.xyz/](https://vojislavkorac.xyz/)">vojislavkorac.xyz</a>.</em>
+    <em>Thanks for visiting my profile! Feel free to connect on <a href="https://www.linkedin.com/in/vojislavkorac/">LinkedIn</a> or explore more of my work at <a href="https://vojislavkorac.xyz/">vojislavkorac.xyz</a>.</em>
   </p>
 </div>
 
