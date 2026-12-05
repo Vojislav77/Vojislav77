@@ -15,7 +15,7 @@
 
   <br>
 
-<!-- Tech Stack & Platforms (Light Theme - Single Clean Row) -->
+  <!-- Tech Stack & Platforms -->
   <p>
     <a href="https://skillicons.dev">
       <img src="https://skillicons.dev/icons?i=linux,windows,js,ts,py,rust,bash,html,css,nextjs&theme=light" alt="Tech Stack" />
@@ -24,7 +24,7 @@
 
   <br>
 
-  <!-- GitHub Stats (Reliable Light Theme Cards) -->
+  <!-- GitHub Stats -->
   <p>
     <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vojislav77&theme=default" alt="GitHub Stats" />
     &nbsp;
@@ -34,7 +34,23 @@
 
 <br>
 
-### Calendars & Scheduling
+### Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Habitat](https://github.com/Vojislav77/habitat)** | Full-stack habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
+| **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern, clean calendar web application | JavaScript, HTML, CSS |
+| **[Fotogalerija Studio](https://github.com/Vojislav77/fotogalerija-studio)** | Local photo color-grading studio and portfolio exporter | HTML, JavaScript |
+| **[Little Notes](https://github.com/Vojislav77/little-notes)** | Lightweight, fast markdown note-taking desktop app | Rust, Markdown |
+
+<br>
+
+### All Repositories
+
+<details>
+<summary><strong>Calendars & Scheduling (6)</strong></summary>
+<br>
+
 - **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** — Modern calendar application *(JavaScript, HTML, CSS)*
 - **[Orthodox Calendar](https://github.com/Vojislav77/orthodox-calendar)** — Orthodox Christian calendar *(JavaScript, HTML, CSS)*
 - **[UFC Calendar](https://github.com/Vojislav77/ufc-calendar)** — UFC event calendar *(JavaScript, HTML, CSS)*
@@ -42,7 +58,12 @@
 - **[F1 Calendar 2026](https://github.com/Vojislav77/f1-calendar-2026)** — Formula 1 2026 event calendar *(JavaScript, HTML, CSS)*
 - **[Global Time Meeting Scheduler](https://github.com/Vojislav77/global-time-meeting-scheduler)** — Global time zone meeting planner *(JavaScript, HTML, CSS)*
 
-### Health, Fitness & Productivity
+</details>
+
+<details>
+<summary><strong>Health, Fitness & Productivity (8)</strong></summary>
+<br>
+
 - **[Habitat](https://github.com/Vojislav77/habitat)** — Habit tracking application *(TypeScript, Next.js, Tailwind, PostgreSQL)*
 - **[Weight Tracker](https://github.com/Vojislav77/weight-tracker)** — Health and weight tracking application *(JavaScript, HTML, CSS)*
 - **[Fast](https://github.com/Vojislav77/fast)** — Fasting timer and performance utility *(JavaScript, HTML, CSS)*
@@ -52,7 +73,12 @@
 - **[Little Notes](https://github.com/Vojislav77/little-notes)** — Lightweight markdown note-taking app *(Rust, Markdown)*
 - **[Little Tasks](https://github.com/Vojislav77/little-tasks)** — Simple and fast task management *(Rust)*
 
-### Web & Desktop Applications
+</details>
+
+<details>
+<summary><strong>Web & Desktop Applications (7)</strong></summary>
+<br>
+
 - **[Portfolio Website](https://github.com/Vojislav77/portfolio-website)** — Portfolio website template *(JavaScript, HTML, CSS)*
 - **[Portfolio Starter Website](https://github.com/Vojislav77/portfolio-starter-website)** — Portfolio Starter website template *(JavaScript, HTML, CSS)*
 - **[Gallery Website](https://github.com/Vojislav77/gallery-website)** — Photo gallery website template *(JavaScript, HTML, CSS)*
@@ -61,22 +87,39 @@
 - **[Dynamic Wrapper](https://github.com/Vojislav77/dynamic-wrapper)** — Dynamic wrapping utility *(JavaScript, HTML, CSS)*
 - **[Weather Dash](https://github.com/Vojislav77/weather-dash)** — Weather forecast dashboard *(Python)*
 
-### Media, Audio & Image Tools
+</details>
+
+<details>
+<summary><strong>Media, Audio & Image Tools (5)</strong></summary>
+<br>
+
 - **[CUE Splitter](https://github.com/Vojislav77/cue-splitter)** — CUE sheet audio file splitter *(Shell)*
 - **[Audio to MP3 Converter](https://github.com/Vojislav77/audio-to-mp3-converter)** — Audio format conversion tool *(Python)*
 - **[World Radio](https://github.com/Vojislav77/world-radio)** — World radio streaming application *(JavaScript, HTML)*
 - **[Image Converter](https://github.com/Vojislav77/image-converter)** — Image compression and format converter *(Python)*
 - **[Fotogalerija Studio](https://github.com/Vojislav77/fotogalerija-studio)** — Local photo color-grading studio and portfolio exporter *(HTML)*
 
-### Browser Extensions & Sidebars
+</details>
+
+<details>
+<summary><strong>Browser Extensions & Sidebars (2)</strong></summary>
+<br>
+
 - **[Apple Podcast Fox Sidebar](https://github.com/Vojislav77/apple-podcast-fox-sidebar)** — Apple Podcast sidebar extension *(JavaScript, Firefox)*
 - **[Weather Fox Sidebar](https://github.com/Vojislav77/weather-fox-sidebar)** — Weather sidebar extension *(JavaScript, Firefox)*
 
-### DevOps, Networking & Utilities
+</details>
+
+<details>
+<summary><strong>DevOps, Networking & Utilities (4)</strong></summary>
+<br>
+
 - **[Uptime Monitor](https://github.com/Vojislav77/uptime-monitor)** — Service uptime monitoring tool *(Python)*
 - **[Subnet Calculator](https://github.com/Vojislav77/subnet-calculator)** — Network subnet calculation tool *(JavaScript, HTML, CSS)*
 - **[Plasma Guard](https://github.com/Vojislav77/plasma-guard)** — Security and antivirus scanner tool *(Python)*
 - **[Magnet](https://github.com/Vojislav77/magnet)** — Torrent client desktop downloader *(Python)*
+
+</details>
 
 <br>
 
