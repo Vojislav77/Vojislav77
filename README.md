@@ -149,3 +149,10 @@ flowchart LR
     click Etsy "https://www.etsy.com/shop/VKStudioCoSerbia" _blank
     click Gumroad "https://vkstudioco.gumroad.com/" _blank
     click Payhip "https://payhip.com/vkstudioco" _blank
+
+<p>
+    <em>Thanks for visiting my profile! Feel free to connect on <a href="[https://www.linkedin.com/in/vojislavkorac/](https://www.linkedin.com/in/vojislavkorac/)">LinkedIn</a> or explore more of my work at <a href="[https://vojislavkorac.xyz/](https://vojislavkorac.xyz/)">vojislavkorac.xyz</a>.</em>
+  </p>
+</div>
+
+<br>
