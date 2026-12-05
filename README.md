@@ -9,7 +9,7 @@
   <p>
     <a href="https://vojislavkorac.xyz/"><strong>Portfolio</strong></a> &nbsp;&bull;&nbsp;
     <a href="https://fotogalerija.xyz/"><strong>Photography</strong></a> &nbsp;&bull;&nbsp;
-    <a href="https://vkstudioco.xyz/"><strong>VK Studio Co.</strong></a> &nbsp;&bull;&nbsp;
+    <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a> &nbsp;&bull;&nbsp;
     <a href="https://www.linkedin.com/in/vojislavkorac/"><strong>LinkedIn</strong></a>
   </p>
 </div>
@@ -67,9 +67,9 @@
 <div align="center">
   <h3>Digital Products & Free Releases</h3>
   <p>
-    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/"><strong>VK Studio Co.</strong></a>
+    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
     <br>
-    You can find the full collections on <strong>Etsy</strong>, <strong>Gumroad</strong>, and <strong>Payhip</strong>—and I regularly share free versions, samples, and starter assets right here on GitHub.
+    You can find the full collections on <a href="https://www.etsy.com/shop/VKStudioCoSerbia" target="_blank" rel="noopener noreferrer"><strong>Etsy</strong></a>, <a href="https://vkstudioco.gumroad.com/" target="_blank" rel="noopener noreferrer"><strong>Gumroad</strong></a>, and <a href="https://payhip.com/vkstudioco" target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a>—and I regularly share free versions, samples, and starter assets right here on GitHub.
   </p>
   <p>
     <em>Thanks for visiting my profile! Feel free to connect on <a href="https://www.linkedin.com/in/vojislavkorac/">LinkedIn</a> or explore more of my work at <a href="https://vojislavkorac.xyz/">vojislavkorac.xyz</a>.</em>
