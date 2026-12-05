@@ -15,10 +15,10 @@
 
   <br>
 
-  <!-- Tech Stack & Platforms -->
+<!-- Tech Stack & Platforms -->
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=linux,windows,js,ts,py,rust,bash,html,css,nextjs&theme=light" alt="Tech Stack" />
+      <img height="32" src="https://skillicons.dev/icons?i=linux,windows,js,ts,py,rust,bash,html,css,nextjs&theme=light" alt="Tech Stack" />
     </a>
   </p>
 
