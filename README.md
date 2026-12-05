@@ -9,6 +9,7 @@
   <p>
     <a href="https://vojislavkorac.xyz/"><strong>Portfolio</strong></a> &nbsp;&bull;&nbsp;
     <a href="https://fotogalerija.xyz/"><strong>Photography</strong></a> &nbsp;&bull;&nbsp;
+    <a href="https://vkstudioco.xyz/"><strong>VK Studio Co.</strong></a> &nbsp;&bull;&nbsp;
     <a href="https://www.linkedin.com/in/vojislavkorac/"><strong>LinkedIn</strong></a>
   </p>
 </div>
