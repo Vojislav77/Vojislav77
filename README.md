@@ -129,7 +129,7 @@
 <div align="center">
   <h3>Digital Products & Free Releases</h3>
   <p>
-    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
+    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
   </p>
 </div>
 
@@ -145,16 +145,17 @@ flowchart LR
     Store --> Gumroad["Gumroad"]
     Store --> Payhip["Payhip"]
 
-    click Studio "https://vkstudioco.xyz/" _blank
-    click Etsy "https://www.etsy.com/shop/VKStudioCoSerbia" _blank
-    click Gumroad "https://vkstudioco.gumroad.com/" _blank
-    click Payhip "https://payhip.com/vkstudioco" _blank
+    click Studio "[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" _blank
+    click Etsy "[https://www.etsy.com/shop/VKStudioCoSerbia](https://www.etsy.com/shop/VKStudioCoSerbia)" _blank
+    click Gumroad "[https://vkstudioco.gumroad.com/](https://vkstudioco.gumroad.com/)" _blank
+    click Payhip "[https://payhip.com/vkstudioco](https://payhip.com/vkstudioco)" _blank
+```
 
 ---
 
 <div align="center">
   <p>
-    <em>Thanks for visiting my profile! Feel free to connect on <a href="[https://www.linkedin.com/in/vojislavkorac/](https://www.linkedin.com/in/vojislavkorac/)">LinkedIn</a> or explore more of my work at <a href="[https://vojislavkorac.xyz/](https://vojislavkorac.xyz/)">vojislavkorac.xyz</a>.</em>
+    <em>Thanks for visiting my profile! Feel free to connect on <a href="https://www.linkedin.com/in/vojislavkorac/">LinkedIn</a> or explore more of my work at <a href="https://vojislavkorac.xyz/">vojislavkorac.xyz</a>.</em>
   </p>
 </div>
 
