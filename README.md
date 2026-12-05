@@ -130,22 +130,22 @@
   <h3>Digital Products & Free Releases</h3>
   <p>
     Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
+    <br>
+    You can find the full collections on <a href="[https://www.etsy.com/shop/VKStudioCoSerbia](https://www.etsy.com/shop/VKStudioCoSerbia)" target="_blank" rel="noopener noreferrer"><strong>Etsy</strong></a>, <a href="[https://vkstudioco.gumroad.com/](https://vkstudioco.gumroad.com/)" target="_blank" rel="noopener noreferrer"><strong>Gumroad</strong></a>, and <a href="[https://payhip.com/vkstudioco](https://payhip.com/vkstudioco)" target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a>—and I regularly share free versions, samples, and starter assets right here on GitHub.
+  </p>
+
+  <br>
+
+  <!-- Clean Static Flow Diagram (No Zoom/Pan UI Buttons) -->
+  <p>
+    <img src="[https://mermaid.ink/svg/pako:eNp1kMFOwzAMhl_F8jkH2m1T1wE7IaEJiUs79ZDUoUnjJmsSpw5V1bsTVwy2m6Xf9vz_2X4z6FhaJ00y8l523h5k1e1hD779wS-vT-u1Q0r0gO6D7a8j6sV-3z1t1w4a1qV10iQj72Xn7UFW3R724Nsf_PL6tF47pEQP6D7Y_jqiXuz33dN27aBhXVonTTLynv8P_gE9X1-b](https://mermaid.ink/svg/pako:eNp1kMFOwzAMhl_F8jkH2m1T1wE7IaEJiUs79ZDUoUnjJmsSpw5V1bsTVwy2m6Xf9vz_2X4z6FhaJ00y8l523h5k1e1hD779wS-vT-u1Q0r0gO6D7a8j6sV-3z1t1w4a1qV10iQj72Xn7UFW3R724Nsf_PL6tF47pEQP6D7Y_jqiXuz33dN27aBhXVonTTLynv8P_gE9X1-b)" alt="VK Studio Co. Ecosystem" />
+  </p>
+
+  <br>
+
+  <p>
+    <em>Thanks for visiting my profile! Feel free to connect on <a href="[https://www.linkedin.com/in/vojislavkorac/](https://www.linkedin.com/in/vojislavkorac/)">LinkedIn</a> or explore more of my work at <a href="[https://vojislavkorac.xyz/](https://vojislavkorac.xyz/)">vojislavkorac.xyz</a>.</em>
   </p>
 </div>
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F8F9FA', 'primaryTextColor': '#24292F', 'primaryBorderColor': '#D0D7DE', 'lineColor': '#57606A', 'secondaryColor': '#FFFFFF', 'tertiaryColor': '#F6F8FA'}}}%%
-flowchart LR
-    Studio["<b>VK Studio Co.</b><br/><i>Digital Templates & Planners</i>"]
-    
-    Studio --> Free["<b>GitHub Free Releases</b><br/>Starter Assets & Sample Files"]
-    Studio --> Store["<b>Full Collections</b><br/>Printables & Editable Templates"]
-    
-    Store --> Etsy["Etsy"]
-    Store --> Gumroad["Gumroad"]
-    Store --> Payhip["Payhip"]
-
-    click Studio "https://vkstudioco.xyz/" _blank
-    click Etsy "https://www.etsy.com/shop/VKStudioCoSerbia" _blank
-    click Gumroad "https://vkstudioco.gumroad.com/" _blank
-    click Payhip "https://payhip.com/vkstudioco" _blank
+<br>
