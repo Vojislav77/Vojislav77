@@ -38,10 +38,11 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Habitat](https://github.com/Vojislav77/habitat)** | Full-stack habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
-| **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern, clean calendar web application | JavaScript, HTML, CSS |
-| **[Fotogalerija Studio](https://github.com/Vojislav77/fotogalerija-studio)** | Local photo color-grading studio and portfolio exporter | HTML, JavaScript |
-| **[Little Notes](https://github.com/Vojislav77/little-notes)** | Lightweight, fast markdown note-taking desktop app | Rust, Markdown |
+| **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern calendar application | JavaScript, HTML, CSS |
+| **[Habitat](https://github.com/Vojislav77/habitat)** | Habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
+| **[Fast](https://github.com/Vojislav77/fast)** | Fasting timer and performance utility | JavaScript, HTML, CSS |
+| **[World Radio](https://github.com/Vojislav77/world-radio)** | World radio streaming application | JavaScript, HTML |
+| **[Plasma Guard](https://github.com/Vojislav77/plasma-guard)** | Security and antivirus scanner tool | Python |
 
 <br>
 
