@@ -129,13 +129,23 @@
 <div align="center">
   <h3>Digital Products & Free Releases</h3>
   <p>
-    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
-    <br>
-    You can find the full collections on <a href="https://www.etsy.com/shop/VKStudioCoSerbia" target="_blank" rel="noopener noreferrer"><strong>Etsy</strong></a>, <a href="https://vkstudioco.gumroad.com/" target="_blank" rel="noopener noreferrer"><strong>Gumroad</strong></a>, and <a href="https://payhip.com/vkstudioco" target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a>—and I regularly share free versions, samples, and starter assets right here on GitHub.
-  </p>
-  <p>
-    <em>Thanks for visiting my profile! Feel free to connect on <a href="https://www.linkedin.com/in/vojislavkorac/">LinkedIn</a> or explore more of my work at <a href="https://vojislavkorac.xyz/">vojislavkorac.xyz</a>.</em>
+    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
   </p>
 </div>
 
-<br>
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F8F9FA', 'primaryTextColor': '#24292F', 'primaryBorderColor': '#D0D7DE', 'lineColor': '#57606A', 'secondaryColor': '#FFFFFF', 'tertiaryColor': '#F6F8FA'}}}%%
+flowchart LR
+    Studio["<b>VK Studio Co.</b><br/><i>Digital Templates & Planners</i>"]
+    
+    Studio --> Free["<b>GitHub Free Releases</b><br/>Starter Assets & Sample Files"]
+    Studio --> Store["<b>Full Collections</b><br/>Printables & Editable Templates"]
+    
+    Store --> Etsy["Etsy"]
+    Store --> Gumroad["Gumroad"]
+    Store --> Payhip["Payhip"]
+
+    click Studio "https://vkstudioco.xyz/" _blank
+    click Etsy "https://www.etsy.com/shop/VKStudioCoSerbia" _blank
+    click Gumroad "https://vkstudioco.gumroad.com/" _blank
+    click Payhip "https://payhip.com/vkstudioco" _blank
