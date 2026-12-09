@@ -38,6 +38,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** | Serbian Orthodox Church liturgical calendar | JavaScript, HTML, CSS |
 | **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern calendar application | JavaScript, HTML, CSS |
 | **[Habitat](https://github.com/Vojislav77/habitat)** | Habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
 | **[Fast](https://github.com/Vojislav77/fast)** | Fasting timer and performance utility | JavaScript, HTML, CSS |
