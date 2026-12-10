@@ -38,6 +38,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[Local News](https://github.com/Vojislav77/local-news)** | Private, zero-dependency personal News Reader | JavaScript, HTML, CSS, Python |
 | **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** | Serbian Orthodox Church liturgical calendar | JavaScript, HTML, CSS |
 | **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern calendar application | JavaScript, HTML, CSS |
 | **[Habitat](https://github.com/Vojislav77/habitat)** | Habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
@@ -53,9 +54,10 @@
 <summary><strong>Calendars & Scheduling (6)</strong></summary>
 <br>
 
+- **[Local News](https://github.com/Vojislav77/local-news)** — Private, zero-dependency personal News Reader *(JavaScript, HTML, CSS, Python)*
 - **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** — Modern calendar application *(JavaScript, HTML, CSS)*
 - **[Orthodox Calendar](https://github.com/Vojislav77/orthodox-calendar)** — Orthodox Christian calendar *(JavaScript, HTML, CSS)*
-- **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** | Serbian Orthodox Church liturgical calendar | JavaScript, HTML, CSS |
+- **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** — Serbian Orthodox Church liturgical calendar *(JavaScript, HTML, CSS)*
 - **[UFC Calendar](https://github.com/Vojislav77/ufc-calendar)** — UFC event calendar *(JavaScript, HTML, CSS)*
 - **[Redstar Calendar](https://github.com/Vojislav77/redstar-calendar)** — Redstar sports calendar application *(JavaScript, HTML, CSS)*
 - **[F1 Calendar 2026](https://github.com/Vojislav77/f1-calendar-2026)** — Formula 1 2026 event calendar *(JavaScript, HTML, CSS)*
