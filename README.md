@@ -38,6 +38,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[GitHub Rude Users](https://github.com/Vojislav77/github-rude-users)** | Track GitHub unfollowers | TypeScript, CSS, HTML |
 | **[Local News](https://github.com/Vojislav77/local-news)** | Private, zero-dependency personal News Reader | JavaScript, HTML, CSS, Python |
 | **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** | Serbian Orthodox Church liturgical calendar | JavaScript, HTML, CSS |
 | **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern calendar application | JavaScript, HTML, CSS |
@@ -84,6 +85,7 @@
 <summary><strong>Web & Desktop Applications (7)</strong></summary>
 <br>
 
+- **[GitHub Rude Users](https://github.com/Vojislav77/github-rude-users)** — Track GitHub unfollowers *(TypeScript, CSS, HTML)*
 - **[Portfolio Website](https://github.com/Vojislav77/portfolio-website)** — Portfolio website template *(JavaScript, HTML, CSS)*
 - **[Portfolio Starter Website](https://github.com/Vojislav77/portfolio-starter-website)** — Portfolio Starter website template *(JavaScript, HTML, CSS)*
 - **[Gallery Website](https://github.com/Vojislav77/gallery-website)** — Photo gallery website template *(JavaScript, HTML, CSS)*
