@@ -130,61 +130,32 @@
 
 <br>
 
+---
+
 <div align="center">
-
-### Digital Products & Free Releases
-
-Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under **[VK Studio Co.](https://vkstudioco.xyz/)**.
-
-<br>
-
-<svg width="720" height="280" viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-  <!-- Main Studio Box -->
-  <rect x="260" y="20" width="200" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <text x="360" y="45" text-anchor="middle" font-size="15" font-weight="600" fill="#24292f">VK Studio Co.</text>
-  <text x="360" y="65" text-anchor="middle" font-size="12" fill="#57606a">Digital Templates &amp; Planners</text>
-
-  <!-- Lines -->
-  <line x1="360" y1="80" x2="360" y2="110" stroke="#8b949e" stroke-width="1.5"/>
-  <line x1="180" y1="110" x2="540" y2="110" stroke="#8b949e" stroke-width="1.5"/>
-  <line x1="180" y1="110" x2="180" y2="140" stroke="#8b949e" stroke-width="1.5"/>
-  <line x1="540" y1="110" x2="540" y2="140" stroke="#8b949e" stroke-width="1.5"/>
-
-  <!-- Free Releases Box -->
-  <a href="https://github.com/YOUR-USERNAME?tab=repositories">
-    <rect x="80" y="140" width="200" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-    <text x="180" y="165" text-anchor="middle" font-size="14" font-weight="600" fill="#24292f">GitHub Free Releases</text>
-    <text x="180" y="185" text-anchor="middle" font-size="12" fill="#57606a">Starter Assets &amp; Samples</text>
-  </a>
-
-  <!-- Full Collections Box -->
-  <rect x="440" y="140" width="200" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
-  <text x="540" y="165" text-anchor="middle" font-size="14" font-weight="600" fill="#24292f">Full Collections</text>
-  <text x="540" y="185" text-anchor="middle" font-size="12" fill="#57606a">Printables &amp; Templates</text>
-
-  <!-- Store Links -->
-  <line x1="540" y1="200" x2="540" y2="225" stroke="#8b949e" stroke-width="1.5"/>
-  <line x1="420" y1="225" x2="660" y2="225" stroke="#8b949e" stroke-width="1.5"/>
-  
-  <a href="https://www.etsy.com/shop/VKStudioCoSerbia">
-    <rect x="400" y="235" width="80" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="440" y="254" text-anchor="middle" font-size="12" fill="#0969da">Etsy</text>
-  </a>
-  
-  <a href="https://vkstudioco.gumroad.com/">
-    <rect x="500" y="235" width="80" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="540" y="254" text-anchor="middle" font-size="12" fill="#0969da">Gumroad</text>
-  </a>
-  
-  <a href="https://payhip.com/vkstudioco">
-    <rect x="600" y="235" width="80" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-    <text x="640" y="254" text-anchor="middle" font-size="12" fill="#0969da">Payhip</text>
-  </a>
-</svg>
-
+  <h3>Digital Products & Free Releases</h3>
+  <p>
+    Alongside my open-source work, I design and publish digital templates, planners, and productivity systems under <a href="https://vkstudioco.xyz/" target="_blank" rel="noopener noreferrer"><strong>VK Studio Co.</strong></a>
+  </p>
 </div>
 
----
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F8F9FA', 'primaryTextColor': '#24292F', 'primaryBorderColor': '#D0D7DE', 'lineColor': '#57606A', 'secondaryColor': '#FFFFFF', 'tertiaryColor': '#F6F8FA'}}}%%
+flowchart LR
+    Studio["<b>VK Studio Co.</b><br/><i>Digital Templates & Planners</i>"]
+    
+    Studio --> Free["<b>GitHub Free Releases</b><br/>Starter Assets & Sample Files"]
+    Studio --> Store["<b>Full Collections</b><br/>Printables & Editable Templates"]
+    
+    Store --> Etsy["Etsy"]
+    Store --> Gumroad["Gumroad"]
+    Store --> Payhip["Payhip"]
+
+    click Studio "[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" _blank
+    click Etsy "[https://www.etsy.com/shop/VKStudioCoSerbia](https://www.etsy.com/shop/VKStudioCoSerbia)" _blank
+    click Gumroad "[https://vkstudioco.gumroad.com/](https://vkstudioco.gumroad.com/)" _blank
+    click Payhip "[https://payhip.com/vkstudioco](https://payhip.com/vkstudioco)" _blank
+```
 
 <div align="center">
   <p>
