@@ -74,7 +74,7 @@
 - **[Weight Tracker](https://github.com/Vojislav77/weight-tracker)** — Health and weight tracking application *(JavaScript, HTML, CSS)*
 - **[Fast](https://github.com/Vojislav77/fast)** — Fasting timer and performance utility *(JavaScript, HTML, CSS)*
 - **[Alternate Day Fasting Tracker](https://github.com/Vojislav77/alternate-day-fasting-tracker)** — Alternate day fasting health tracker *(JavaScript, HTML, CSS)*
-- **[IF Tracker](https://github.com/Vojislav77/if-tracker)** — Intermittent fasting tracker *(JavaScript, HTML, CSS)*
+- **[IF Tracker](https://github.com/Vojislav77/if-tracker)** — Intermittent fasting tracker *(Electron, HTML, React, TypeScript)*
 - **[Book Collection Tracker](https://github.com/Vojislav77/book-collection-tracker)** — Personal book collection manager *(JavaScript, HTML, CSS)*
 - **[Little Notes](https://github.com/Vojislav77/little-notes)** — Lightweight markdown note-taking app *(Rust, Markdown)*
 - **[Little Tasks](https://github.com/Vojislav77/little-tasks)** — Simple and fast task management *(Rust)*
