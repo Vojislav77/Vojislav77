@@ -39,11 +39,11 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[GitHub Rude Users](https://github.com/Vojislav77/github-rude-users)** | Track GitHub unfollowers | TypeScript, CSS, HTML |
-| **[Local News](https://github.com/Vojislav77/local-news)** | Private, zero-dependency personal News Reader | JavaScript, HTML, CSS, Python |
+| **[Local News](https://github.com/Vojislav77/local-news)** | Private, zero-dependency personal News Reader | Node.js, JavaScript, HTML, CSS |
 | **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** | Serbian Orthodox Church liturgical calendar | JavaScript, HTML, CSS |
 | **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** | Modern calendar application | JavaScript, HTML, CSS |
 | **[Habitat](https://github.com/Vojislav77/habitat)** | Habit tracking application | TypeScript, Next.js, Tailwind, PostgreSQL |
-| **[Fast](https://github.com/Vojislav77/fast)** | Fasting timer and performance utility | JavaScript, HTML, CSS |
+| **[Fast](https://github.com/Vojislav77/fast)** | Intermittent fasting, hydration, and weight tracker | TypeScript, React, Electron, Vite |
 | **[World Radio](https://github.com/Vojislav77/world-radio)** | World radio streaming application | JavaScript, HTML |
 | **[Plasma Guard](https://github.com/Vojislav77/plasma-guard)** | Security and antivirus scanner tool | Python |
 
@@ -52,15 +52,14 @@
 ### All Repositories
 
 <details>
-<summary><strong>Calendars & Scheduling (6)</strong></summary>
+<summary><strong>Calendars & Scheduling (7)</strong></summary>
 <br>
 
-- **[Local News](https://github.com/Vojislav77/local-news)** — Private, zero-dependency personal News Reader *(JavaScript, HTML, CSS, Python)*
 - **[Lumen Calendar](https://github.com/Vojislav77/lumen-calendar)** — Modern calendar application *(JavaScript, HTML, CSS)*
 - **[Orthodox Calendar](https://github.com/Vojislav77/orthodox-calendar)** — Orthodox Christian calendar *(JavaScript, HTML, CSS)*
 - **[Orthodox Calendar 2027](https://github.com/Vojislav77/orthodox-calendar-2027)** — Serbian Orthodox Church liturgical calendar *(JavaScript, HTML, CSS)*
 - **[UFC Calendar](https://github.com/Vojislav77/ufc-calendar)** — UFC event calendar *(JavaScript, HTML, CSS)*
-- **[Redstar Calendar](https://github.com/Vojislav77/redstar-calendar)** — Redstar sports calendar application *(JavaScript, HTML, CSS)*
+- **[Redstar Calendar](https://github.com/Vojislav77/redstar-calendar)** — Red Star (FK Crvena Zvezda) match calendar *(JavaScript, HTML, CSS)*
 - **[F1 Calendar 2026](https://github.com/Vojislav77/f1-calendar-2026)** — Formula 1 2026 event calendar *(JavaScript, HTML, CSS)*
 - **[Global Time Meeting Scheduler](https://github.com/Vojislav77/global-time-meeting-scheduler)** — Global time zone meeting planner *(JavaScript, HTML, CSS)*
 
@@ -72,20 +71,21 @@
 
 - **[Habitat](https://github.com/Vojislav77/habitat)** — Habit tracking application *(TypeScript, Next.js, Tailwind, PostgreSQL)*
 - **[Weight Tracker](https://github.com/Vojislav77/weight-tracker)** — Health and weight tracking application *(JavaScript, HTML, CSS)*
-- **[Fast](https://github.com/Vojislav77/fast)** — Fasting timer and performance utility *(JavaScript, HTML, CSS)*
-- **[Alternate Day Fasting Tracker](https://github.com/Vojislav77/alternate-day-fasting-tracker)** — Alternate day fasting health tracker *(JavaScript, HTML, CSS)*
+- **[Fast](https://github.com/Vojislav77/fast)** — Intermittent fasting, hydration, and weight tracker *(TypeScript, React, Electron, Vite)*
+- **[Alternate Day Fasting Tracker](https://github.com/Vojislav77/alternate-day-fasting-tracker)** — Alternate day fasting health tracker *(TypeScript, React, Electron, Vite)*
 - **[IF Tracker](https://github.com/Vojislav77/if-tracker)** — Intermittent fasting tracker *(Electron, HTML, React, TypeScript)*
-- **[Book Collection Tracker](https://github.com/Vojislav77/book-collection-tracker)** — Personal book collection manager *(JavaScript, HTML, CSS)*
-- **[Little Notes](https://github.com/Vojislav77/little-notes)** — Lightweight markdown note-taking app *(Rust, Markdown)*
-- **[Little Tasks](https://github.com/Vojislav77/little-tasks)** — Simple and fast task management *(Rust)*
+- **[Book Collection Tracker](https://github.com/Vojislav77/book-collection-tracker)** — Personal book collection manager *(TypeScript, React, Electron, Vite)*
+- **[Little Notes](https://github.com/Vojislav77/little-notes)** — Lightweight markdown note-taking app *(Rust, Tauri, Svelte, TypeScript)*
+- **[Little Tasks](https://github.com/Vojislav77/little-tasks)** — Simple and fast task management *(Rust, Tauri, Svelte, TypeScript)*
 
 </details>
 
 <details>
-<summary><strong>Web & Desktop Applications (7)</strong></summary>
+<summary><strong>Web & Desktop Applications (9)</strong></summary>
 <br>
 
 - **[GitHub Rude Users](https://github.com/Vojislav77/github-rude-users)** — Track GitHub unfollowers *(TypeScript, CSS, HTML)*
+- **[Local News](https://github.com/Vojislav77/local-news)** — Private, zero-dependency personal News Reader *(Node.js, JavaScript, HTML, CSS)*
 - **[Portfolio Website](https://github.com/Vojislav77/portfolio-website)** — Portfolio website template *(JavaScript, HTML, CSS)*
 - **[Portfolio Starter Website](https://github.com/Vojislav77/portfolio-starter-website)** — Portfolio Starter website template *(JavaScript, HTML, CSS)*
 - **[Gallery Website](https://github.com/Vojislav77/gallery-website)** — Photo gallery website template *(JavaScript, HTML, CSS)*
@@ -151,10 +151,10 @@ flowchart LR
     Store --> Gumroad["Gumroad"]
     Store --> Payhip["Payhip"]
 
-    click Studio "[https://vkstudioco.xyz/](https://vkstudioco.xyz/)" _blank
-    click Etsy "[https://www.etsy.com/shop/VKStudioCoSerbia](https://www.etsy.com/shop/VKStudioCoSerbia)" _blank
-    click Gumroad "[https://vkstudioco.gumroad.com/](https://vkstudioco.gumroad.com/)" _blank
-    click Payhip "[https://payhip.com/vkstudioco](https://payhip.com/vkstudioco)" _blank
+    click Studio "https://vkstudioco.xyz/" _blank
+    click Etsy "https://www.etsy.com/shop/VKStudioCoSerbia" _blank
+    click Gumroad "https://vkstudioco.gumroad.com/" _blank
+    click Payhip "https://payhip.com/vkstudioco" _blank
 ```
 
 <div align="center">
