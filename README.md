@@ -104,7 +104,7 @@
 - **[Audio to MP3 Converter](https://github.com/Vojislav77/audio-to-mp3-converter)** — Audio format conversion tool *(Python)*
 - **[World Radio](https://github.com/Vojislav77/world-radio)** — World radio streaming application *(JavaScript, HTML)*
 - **[Image Converter](https://github.com/Vojislav77/image-converter)** — Image compression and format converter *(Python)*
-- **[Fotogalerija Studio](https://github.com/Vojislav77/fotogalerija-studio)** — Local photo color-grading studio and portfolio exporter *(HTML)*
+- **[FG Studio](https://github.com/Vojislav77/fg-studio)** — Local photo color-grading studio and portfolio exporter *(HTML)*
 
 </details>
 
